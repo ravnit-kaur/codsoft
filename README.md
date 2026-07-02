@@ -4,7 +4,7 @@ This project is a responsive Job Board website developed using HTML, CSS, and Ja
 
 #OUTPUT
 <img width="1366" height="768" alt="Job Board Website and 1 more page - Personal - Microsoft​ Edge 02-07-2026 16_23_18" src="https://github.com/user-attachments/assets/b824d443-37a1-4e71-b24d-8f3309cbca61" />
-<img width="1366" height="768" alt="Job Board Website and 1 more page - Personal - Microsoft​ Edge 02-07-2026 16_23_18" src="https://github.com/user-attachments/assets/7bcd8e74-b9b0-45fd-9a38-c5e20ffa9ae9" />
+<img width="1366" height="768" alt="Job Board Website and 1 more page - Personal - Microsoft​ Edge 02-07-2026 16_24_25" src="https://github.com/user-attachments/assets/e52ab13f-147f-40e4-8985-05187de2b9a8" />
 
 
 QUIZ WEBSITE;
